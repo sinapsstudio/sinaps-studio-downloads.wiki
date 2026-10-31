@@ -60,8 +60,26 @@ Keep one row per case, model and repetition. The row below is an empty template,
 
 Summarize correct attempts out of five, failures and timing spread separately. Preserve raw records. These small cases test specific requirements; they do not establish a general intelligence ranking.
 
+### Share the run with your team
+
+Use Studio Community to discuss a comparison alongside its files and result cards. In a group inside your organization's workspace, share:
+
+- The CSV/JSON report and original outputs or logs.
+- A run identifier, code commit, prompt/checker revisions, model/provider and hardware/runtime.
+- Timings, provider-reported usage, pass/fail/not-run outcomes and the reference or test used for scoring.
+
+Keep your benchmark runner and checker responsible for producing the measurements and scores. Each post can link to the versioned export so the team can trace a disputed result.
+
+Community membership and attachments currently use the same organization's access. A group with external collaborators needs an agreed shared workspace and member access.
+
+*Existing Studio demo/QA examples below: audio inference, CPU training and a dataset snapshot.*
+
+![Studio Community demo showing a team feed, result attachment options and an audio inference card.](https://github.com/user-attachments/assets/7e6019cf-c4ea-47d2-bdcf-d3a589519685)
+
+![Studio Community demo showing a CPU training result card and an Iris dataset snapshot.](https://github.com/user-attachments/assets/752a4a4c-0e58-4c44-953f-200ad3c0b23d)
+
 ### Evaluate the workspace
 
-Sinaps Studio brings model comparison, agent labs, RAG and data tools into one workspace. [Explore Sinaps Studio and evaluation options](https://www.sinapsdata.com.br/). Compute access and model-provider consumption are separate from the Studio licence.
+Try the Windows x64 workspace with the **30-day Professional evaluation**. Configure your provider API account or a supported local model server. [Explore Sinaps Studio and evaluation options](https://www.sinapsdata.com.br/). Compute access and model-provider consumption are separate from the Studio licence.
 
 Further reading: [NVIDIA LLM benchmarking metric definitions](https://developer.nvidia.com/blog/llm-benchmarking-fundamental-concepts/) · [Hugging Face tokenizer documentation](https://huggingface.co/docs/transformers/main/main_classes/tokenizer).
