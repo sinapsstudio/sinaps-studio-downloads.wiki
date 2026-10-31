@@ -2,7 +2,7 @@
 
 Three models can produce three convincing answers. Which response matches a reference, and what time and usage does it take?
 
-This is a proposed protocol, not a report of completed experiments. Published by SinapsData for Sinaps Studio, a commercial Windows x64 application. This guide was drafted with AI assistance; no model runs were performed for it.
+This is a proposed protocol, not a report of completed experiments. This guide was drafted with AI assistance; no model runs were performed for it.
 
 ![Sinaps Studio comparison workspace with three model panels, the same visible arithmetic question, responses, token counters and timers.](https://github.com/user-attachments/assets/447d6766-f01b-407a-b3b8-ee1bb4eaca35)
 
